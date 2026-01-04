@@ -1,0 +1,205 @@
+/* --- Variables (Theme Colors) --- */
+:root {
+    --primary: #8b4513; /* Saddle Brown */
+    --secondary: #d2691e; /* Chocolate */
+    --bg-color: #fdfbf7; /* Off-white/Paper color */
+    --text-color: #2c2c2c;
+    --nav-bg: #5c4033; /* Dark Wood */
+    --nav-text: #fff;
+    --card-bg: #fff;
+}
+
+/* Dark Mode Variables */
+.dark-mode {
+    --primary: #deb887; /* Burlywood (Lighter brown) */
+    --secondary: #cd853f;
+    --bg-color: #262626; /* Dark Grey */
+    --text-color: #eaeaea;
+    --nav-bg: #1a1a1a;
+    --card-bg: #333;
+}
+
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif; /* Serif font looks more "bookish" */
+    transition: all 0.3s ease;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Navigation --- */
+nav {
+    background-color: var(--nav-bg);
+    color: var(--nav-text);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.nav-extras {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+}
+
+#theme-toggle {
+    background: none;
+    border: 1px solid #ddd;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* --- Main Content --- */
+main {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* --- About Page --- */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgba(139, 69, 19, 0.1);
+}
+
+.features {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    background-color: var(--secondary);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-family: sans-serif;
+}
+
+/* --- Book Grid (Products) --- */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.book-card {
+    background-color: var(--card-bg);
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.book-card:hover {
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+.book-card img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: var(--primary);
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* --- Forms --- */
+.form-container {
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* --- Buttons --- */
+.btn, .btn-small {
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: sans-serif;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.btn-small {
+    padding: 5px 15px;
+    font-size: 0.9rem;
+}
+
+.btn:hover, .btn-small:hover {
+    background-color: var(--secondary);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--nav-bg);
+    color: #ccc;
+    font-size: 0.8rem;
+    margin-top: auto;
+}

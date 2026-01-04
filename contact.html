@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Soma Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Soma Books 📚</div>
+        <ul class="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="products.html">Books</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-extras">
+            <span id="cart-count">Cart: 0</span>
+            <button id="theme-toggle">🌙 Mode</button>
+        </div>
+    </nav>
+
+    <main>
+        <div class="form-container">
+            <h1>Request a Book</h1>
+            <p>Can't find what you are looking for? Let us know.</p>
+
+            <form id="bookForm" onsubmit="return validateForm(event)">
+                <label>Your Name</label>
+                <input type="text" id="username" placeholder="Enter name">
+
+                <label>Email Address</label>
+                <input type="text" id="email" placeholder="email@example.com">
+
+                <label>Book Title / Message</label>
+                <textarea id="message" rows="4" placeholder="I am looking for..."></textarea>
+
+                <button type="submit" class="btn">Send Request</button>
+                <p id="feedback"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Soma Books. Happy Reading!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
